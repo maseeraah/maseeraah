@@ -1,5 +1,7 @@
-## Hi there 👋
-
+Name - Maseera Anees 
+Branch - B-Tech with specialization in Cybersecurity and Digital Forensics 
+I am a student of year 2025
+I hope to learn evrything that leads to protected systems and digital wellbeing.
 <!--
 **maseeraah/maseeraah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
